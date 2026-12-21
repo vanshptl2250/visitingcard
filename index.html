@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nipul Patel — Tisha Auto Garage</title>
+  <meta name="description" content="Digital visiting card for Nipul Patel, Tisha Auto Garage, Jahangir Pura, Surat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="stage">
+    <div class="card-scene">
+      <div class="card-tilt" id="cardTilt">
+        <div
+          class="card-flipper"
+          id="cardFlipper"
+          role="region"
+          aria-label="Visiting card for Nipul Patel, Tisha Auto Garage"
+        >
+          <!-- FRONT FACE -->
+          <section
+            class="card-face card-front"
+            id="cardFront"
+            aria-label="Nipul Patel — Tisha Auto Garage (Front)"
+            aria-hidden="false"
+          >
+            <div class="card-grain" aria-hidden="true"></div>
+            <div class="card-sheen" aria-hidden="true"></div>
+
+            <div class="front-top">
+              <span class="caption-serif">Garage · Surat</span>
+            </div>
+
+            <div class="front-center">
+              <div class="brand-lockup brand-lockup-front" aria-label="Tisha Auto Garage">
+                <svg
+                  class="brand-emblem"
+                  viewBox="0 0 120 48"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <!-- Rear and front wheels -->
+                  <circle cx="30" cy="34" r="9.2" stroke="currentColor" stroke-width="2.1" />
+                  <circle cx="30" cy="34" r="2.3" stroke="currentColor" stroke-width="1.6" opacity="0.9" />
+                  <circle cx="90" cy="34" r="9.2" stroke="currentColor" stroke-width="2.1" />
+                  <circle cx="90" cy="34" r="2.3" stroke="currentColor" stroke-width="1.6" opacity="0.9" />
+                  <!-- Front fork, handlebar, and headlamp -->
+                  <path
+                    d="M90 34L77 10.5L70.5 9.5"
+                    stroke="currentColor"
+                    stroke-width="2.1"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M80 15.5L86 15"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                  <!-- Sculpted tail, seat, and fuel tank -->
+                  <path
+                    d="M21 21.5L36 22.5C42 23 47 22.5 52 19.5C57.5 16 64 14.5 71 15.5L78 17.5"
+                    stroke="currentColor"
+                    stroke-width="2.15"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <!-- Frame, engine block, and exhaust line -->
+                  <path
+                    d="M30 34L51 32.5L67 28L75 18"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    opacity="0.92"
+                  />
+                  <path
+                    d="M52 21L48 31.5M63 32.5L23 30"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    opacity="0.78"
+                  />
+                </svg>
+                <div class="brand-wordmark">
+                  <span class="brand-title">Tisha</span>
+                  <span class="brand-subtitle">AUTO GARAGE</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="front-bottom">
+              <h1 class="holder-name">Nipul Patel</h1>
+              <button
+                type="button"
+                class="flip-btn"
+                id="toBackBtn"
+                aria-label="Turn over for contact details"
+              >
+                <span>Contact</span>
+                <svg
+                  class="flip-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                  <polyline points="21 3 21 9 15 9" />
+                </svg>
+              </button>
+            </div>
+          </section>
+
+          <!-- BACK FACE -->
+          <section
+            class="card-face card-back"
+            id="cardBack"
+            aria-label="Contact details for Nipul Patel"
+            aria-hidden="true"
+          >
+            <div class="card-grain" aria-hidden="true"></div>
+            <div class="card-sheen" aria-hidden="true"></div>
+
+            <!-- Contactless wave mark -->
+            <svg
+              class="nfc-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M8.5 10a3.2 3.2 0 0 1 0 4" />
+              <path d="M11.75 7.5a6.6 6.6 0 0 1 0 9" />
+              <path d="M15 5a10 10 0 0 1 0 14" />
+            </svg>
+
+            <div class="back-top">
+              <a
+                class="qr-tile"
+                id="qrLink"
+                href="https://www.google.com/maps/dir//Tisha+Auto+Garage,+Jahangir+Pura,+Surat,+Gujarat+395005/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be04df796acdee9:0x20e00d6c0e2c3b70?entry=s&ved=1t:269504&ictx=111"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Scan QR code or click to open Tisha Auto Garage location on Google Maps"
+                title="Open Tisha Auto Garage on Google Maps"
+                tabindex="-1"
+              >
+                <svg
+                  id="qrSvg"
+                  class="qr-svg"
+                  viewBox="0 0 57 57"
+                  shape-rendering="crispEdges"
+                  role="img"
+                  aria-label="QR code for Tisha Auto Garage Google Maps directions"
+                >
+                  <rect width="57" height="57" fill="#f9fafb" />
+                  <path id="qrPath" fill="#0b0c0f" d="" />
+                </svg>
+              </a>
+
+              <div class="back-logo-wrap" aria-hidden="true">
+                <div class="brand-lockup brand-lockup-back">
+                  <svg
+                    class="brand-emblem"
+                    viewBox="0 0 120 48"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <circle cx="30" cy="34" r="9.2" stroke="currentColor" stroke-width="2.1" />
+                    <circle cx="30" cy="34" r="2.3" stroke="currentColor" stroke-width="1.6" opacity="0.9" />
+                    <circle cx="90" cy="34" r="9.2" stroke="currentColor" stroke-width="2.1" />
+                    <circle cx="90" cy="34" r="2.3" stroke="currentColor" stroke-width="1.6" opacity="0.9" />
+                    <path
+                      d="M90 34L77 10.5L70.5 9.5"
+                      stroke="currentColor"
+                      stroke-width="2.1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M80 15.5L86 15"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                    <path
+                      d="M21 21.5L36 22.5C42 23 47 22.5 52 19.5C57.5 16 64 14.5 71 15.5L78 17.5"
+                      stroke="currentColor"
+                      stroke-width="2.15"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M30 34L51 32.5L67 28L75 18"
+                      stroke="currentColor"
+                      stroke-width="1.75"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      opacity="0.92"
+                    />
+                    <path
+                      d="M52 21L48 31.5M63 32.5L23 30"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      opacity="0.78"
+                    />
+                  </svg>
+                  <div class="brand-wordmark">
+                    <span class="brand-title">Tisha</span>
+                    <span class="brand-subtitle">AUTO GARAGE</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="back-bottom">
+              <div class="contact-list">
+                <a
+                  class="contact-link"
+                  id="phoneLink"
+                  href="tel:+919879193602"
+                  tabindex="-1"
+                >
+                  <svg
+                    class="contact-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>+91 98791 93602</span>
+                </a>
+              </div>
+
+              <button
+                type="button"
+                class="flip-btn"
+                id="toFrontBtn"
+                aria-label="Turn back to the front"
+                tabindex="-1"
+              >
+                <span>Front</span>
+                <svg
+                  class="flip-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                  <polyline points="21 3 21 9 15 9" />
+                </svg>
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="download-btn" id="downloadBtn">
+        <svg
+          class="download-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.85"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        <span>Download Card</span>
+      </button>
+    </div>
+  </main>
+
+  <script defer src="./app.js"></script>
+</body>
+</html>
